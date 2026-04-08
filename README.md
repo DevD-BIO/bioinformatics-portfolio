@@ -14,3 +14,4 @@ This repository will contain my projects in bioinformatics, genomics, and biomed
 - Linux
 - Bioinformatics workflows
 - Data visualization
+Day 1 setup completed
